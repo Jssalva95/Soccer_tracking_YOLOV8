@@ -1,0 +1,13 @@
+from src.tracking_plotter import TrackingPlotter
+
+def main():
+    video_path = '/home/prometheus/soccer_tracking/data/input/1_720p_clip03.mkv'  # Caminho do seu vídeo
+
+    # Inicialize o plotter para rastrear e plotar
+    plotter = TrackingPlotter(video_path)
+
+    # Realize o rastreamento e plotagem de trajetórias
+    plotter.track_objects()
+
+if __name__ == "__main__":
+    main()
