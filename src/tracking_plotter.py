@@ -5,7 +5,7 @@ from ultralytics import YOLO
 
 
 class TrackingPlotter:
-    def __init__(self, video_path, model_weights="yolov8n.pt", max_tracks=30):
+    def __init__(self, video_path, model_weights="yolov8s.pt", max_tracks=30):
         """
         Inicializa o rastreamento e a plotagem de rastros dos jogadores.
 

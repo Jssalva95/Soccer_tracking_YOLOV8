@@ -239,6 +239,7 @@ pyvenv.cfg
 pip-selfcheck.json
 
 ### Video ###
+*.mp4
 *.3g2
 *.3gp
 *.asf
@@ -247,7 +248,6 @@ pip-selfcheck.json
 *.flv
 *.mkv
 *.mov
-*.mp4
 *.mpg
 *.ogv
 *.rm

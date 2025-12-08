@@ -11,7 +11,7 @@ from src.tracking_plotter import TrackingPlotter
 def main():
     base_dir = os.path.dirname(os.path.abspath(__file__))
     weights_path = os.path.join(base_dir, "yolov8s.pt")
-    video_path = "/home/prometheus/soccer_tracking/data/input/1_720p_clip03.mkv"
+    video_path = "/home/prometheus/soccer_tracking/data/input/1_720p_clip01.mkv"
     output_dir = os.path.join(base_dir, "../outputs")
     
     # Cria o diretório de saída
